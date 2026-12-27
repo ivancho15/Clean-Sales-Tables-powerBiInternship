@@ -1,0 +1,4 @@
+sale_id,date,region,product,units,price,cost
+SALE-0001,2026-01-01,East,Product 1,31,289,25
+SALE-0002,2026-01-02,East,Product 2,14,,26
+SALE-0003,2026-01-03,East,Product 3,24,269,27
