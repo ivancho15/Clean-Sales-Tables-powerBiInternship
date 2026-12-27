@@ -1,4 +1,4 @@
-# Task 01 — Clean Sales Tables (Power BI Internship)
+# Task 01 - Clean Sales Tables (Power BI Internship)
 
 Practical data cleaning and auditing project for sales tables in **Power Query (Power BI Desktop)**, completed as part of the simulated Swynex Technologies internship program (Curriculum V2 / Task 01).
 
