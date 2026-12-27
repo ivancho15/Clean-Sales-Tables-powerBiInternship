@@ -32,7 +32,7 @@ task-01-clean-sales/
 │   ├── 01_normal_case_profile.png
 │   ├── 01_audit_duplicates_zero_rows.png
 │   ├── 02_missing_value_case_evidence_mcode.png
-│   ├── 02_missing_value_case_evidence_null_value
+│   ├── 02_missing_value_case_evidence_null_value.png
 │   └── 03_duplicate_violation_case.png
 ├── validation-template.csv
 └── README.md
@@ -45,7 +45,7 @@ Test results are recorded in `validation-template.csv` (`test_id`, `test_case`, 
 | Test ID | Test Case | Expected Result | Evidence File(s) |
 | :--- | :--- | :--- | :--- |
 | `T01` | Normal input | All 7 fields keep explicit types, 160 valid rows remain in `sales_clean`, and `audit_duplicate_sale_id` returns 0 rows | `evidence/01_normal_case_profile.png`, `evidence/01_audit_duplicates_zero_rows.png` |
-| `T02` | Missing or empty input | Blank/null values remain visible without silent replacement by `0` or fabricated dates | `evidence/02_missing_value_case.png` |
+| `T02` | Missing or empty input | Blank/null values remain visible without silent replacement by `0` or fabricated dates | `evidence/02_missing_value_case_evidence_mcode.png`, `02_missing_value_case_evidence_null_value.png` |
 | `T03` | Constraint violation | Duplicate `sale_id` (or constraint breach) is surfaced by `audit_duplicate_sale_id` (`dup_count > 1`) | `evidence/03_duplicate_violation_case.png` |
 
 - **Original vs. working files:** `raw/practice-data.csv`, `raw/data-dictionary.csv`, and `raw/validation-template.csv` remain untouched; working outputs live in `working/task01-clean-sales.pbix` and `working/m-scripts/`.
