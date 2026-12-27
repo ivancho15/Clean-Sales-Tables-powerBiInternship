@@ -34,7 +34,6 @@ task-01-clean-sales/
 │   ├── 02_missing_value_case_evidence_mcode.png
 │   ├── 02_missing_value_case_evidence_null_value.png
 │   └── 03_duplicate_violation_case.png
-├── validation-template.csv
 └── README.md
 ```
 
